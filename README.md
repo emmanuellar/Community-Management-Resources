@@ -89,6 +89,9 @@ Contributions are highly encouraged! Do you have a helpful guide to share, an in
 * [Quillbot](https://quillbot.com) - for rewriting and enhancing your sentences.
 * [Mirror](https://mirror.xyz) - for visual collaboration.
 
+### Community Messaging & Automation
+* [BridgeWire](https://www.bridgewire.cloud/) – forwards permitted new messages between linked Telegram and WhatsApp accounts with filters and delivery logs. Free plan is Telegram-only; WhatsApp forwarding starts at £7.99/month via linked devices, with account-restriction risk. (Founder submission.)
+
 ### Graphics & Video
 * [Canva](https://canva.com) - for creating graphics, presentations, and even video editing
 * [Invideo](https://invideo.com) - for video editing
